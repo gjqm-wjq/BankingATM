@@ -54,5 +54,3 @@ Database passwords and other private credentials should be configured locally an
 ## Developer
 
 **Goh Jin Quan Marcus**  
-Student ID: **254445Q**  
-Class: **E3-07**
