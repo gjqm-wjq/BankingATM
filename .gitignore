@@ -1,0 +1,9 @@
+# Visual Studio and build output
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# NuGet packages (Visual Studio restores these)
+packages/
