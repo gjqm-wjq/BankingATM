@@ -8,7 +8,7 @@ namespace BankingATM_254445Q
     public partial class frmBalance : Form
     {
         private readonly string connString =
-            "server=localhost;user id=root;password=!eg2e12mySQL;database=abcBANK;sslMode=0;";
+            "server=localhost;user id=root;password=YOUR_PASSWORD_HERE;database=abcBANK;sslMode=0;";
 
         private bool pageSpeechPlayed = false;
         private string balanceSpeechMessage = "Your account balance is displayed.";
