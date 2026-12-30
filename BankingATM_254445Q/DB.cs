@@ -6,7 +6,7 @@ namespace BankingATM_254445Q
     internal static class DB
     {
         public static string ConnString =
-            "server=localhost;user id=root;password=!eg2e12mySQL;database=abcBANK;sslMode=0;";
+            "server=localhost;user id=root;password=YOUR_PASSWORD_HERE;database=abcBANK;sslMode=0;";
 
         /*
          * Shared database helper methods.
